@@ -74,7 +74,67 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="4" name="g2_01.png" width="1672" height="941">
+  <image id="4" name="g1_05.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="965" ytl="44" xbr="1608" ybr="704">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="903" ytl="358" xbr="1008" ybr="668">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="696" ytl="382" xbr="832" ybr="484">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="5" name="g1_06.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="35" ytl="0" xbr="815" ybr="742">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="754" ytl="365" xbr="813" ybr="642">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="920" ytl="350" xbr="1058" ybr="448">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="6" name="g1_07.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="957" ytl="0" xbr="1672" ybr="759">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="954" ytl="417" xbr="995" ybr="534">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="743" ytl="381" xbr="878" ybr="486">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="7" name="g1_08.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="189" ytl="76" xbr="846" ybr="734">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="780" ytl="359" xbr="877" ybr="650">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1274" ytl="360" xbr="1559" ybr="542">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1065" ytl="373" xbr="1100" ybr="411">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="8" name="g2_01.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="1259" ytl="127" xbr="1672" ybr="622">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">true</attribute>
@@ -136,7 +196,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="5" name="g2_02.png" width="1672" height="941">
+  <image id="9" name="g2_02.png" width="1672" height="941">
     <box label="person" occluded="0" z_order="0" xtl="384" ytl="336" xbr="635" ybr="748">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -190,7 +250,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="6" name="g2_03.png" width="1672" height="941">
+  <image id="10" name="g2_03.png" width="1672" height="941">
     <box label="car" occluded="0" z_order="0" xtl="257" ytl="355" xbr="511" ybr="597">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -204,7 +264,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="7" name="g2_04.png" width="1672" height="941">
+  <image id="11" name="g2_04.png" width="1672" height="941">
     <box label="bus" occluded="1" z_order="0" xtl="665" ytl="210" xbr="1033" ybr="581">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -238,7 +298,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="8" name="g3_01.png" width="1672" height="941">
+  <image id="12" name="g3_01.png" width="1672" height="941">
     <box label="car" occluded="1" z_order="0" xtl="193" ytl="341" xbr="531" ybr="661">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -260,7 +320,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="9" name="g3_02.png" width="1672" height="941">
+  <image id="13" name="g3_02.png" width="1672" height="941">
     <box label="car" occluded="1" z_order="0" xtl="121" ytl="138" xbr="568" ybr="577">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -290,7 +350,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="10" name="g3_03.png" width="1672" height="941">
+  <image id="14" name="g3_03.png" width="1672" height="941">
     <box label="car" occluded="0" z_order="0" xtl="24" ytl="288" xbr="512" ybr="655">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -316,7 +376,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="11" name="g3_04.png" width="1672" height="941">
+  <image id="15" name="g3_04.png" width="1672" height="941">
     <box label="car" occluded="1" z_order="0" xtl="269" ytl="306" xbr="602" ybr="690">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -346,7 +406,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="12" name="g4_01.png" width="1672" height="941">
+  <image id="16" name="g4_01.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="326" ytl="269" xbr="734" ybr="681">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -364,7 +424,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="13" name="g4_02.png" width="1672" height="941">
+  <image id="17" name="g4_02.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="740" ytl="343" xbr="849" ybr="459">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -378,7 +438,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="14" name="g4_03.png" width="1672" height="941">
+  <image id="18" name="g4_03.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="425" ytl="253" xbr="787" ybr="598">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -396,7 +456,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="15" name="g4_04.png" width="1672" height="941">
+  <image id="19" name="g4_04.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="637" ytl="342" xbr="762" ybr="491">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -410,7 +470,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="16" name="g5_01.png" width="1672" height="941">
+  <image id="20" name="g5_01.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="244" ytl="166" xbr="578" ybr="505">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -496,7 +556,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="17" name="g5_02.png" width="1672" height="941">
+  <image id="21" name="g5_02.png" width="1672" height="941">
     <box label="bus" occluded="1" z_order="0" xtl="180" ytl="189" xbr="675" ybr="448">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
@@ -554,7 +614,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="18" name="g5_03.png" width="1672" height="941">
+  <image id="22" name="g5_03.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="0" ytl="0" xbr="544" ybr="779">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">true</attribute>
@@ -608,7 +668,7 @@
       <attribute name="truncated">false</attribute>
     </box>
   </image>
-  <image id="19" name="g5_04.png" width="1672" height="941">
+  <image id="23" name="g5_04.png" width="1672" height="941">
     <box label="bus" occluded="0" z_order="0" xtl="1243" ytl="0" xbr="1672" ybr="773">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">true</attribute>
